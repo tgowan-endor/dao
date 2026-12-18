@@ -15,7 +15,7 @@ MarkupSafe==3.0.3
 packaging==25.0
 pydata-sphinx-theme==0.16.1
 Pygments==2.19.2
-requests==2.32.5
+requests==2.33.1
 roman-numerals==4.1.0
 roman-numerals-py==4.1.0
 snowballstemmer==3.0.1
